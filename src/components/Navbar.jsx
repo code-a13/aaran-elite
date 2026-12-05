@@ -35,19 +35,13 @@ export default function Navbar() {
 
       <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-zinc-200/80">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-          <Link to="/" className="flex items-center gap-3 group" aria-label="Aaran Elite Home">
-            <div className="w-10 h-10 rounded-xl bg-[#12372A] flex items-center justify-center text-white shadow-sm group-hover:bg-[#0C261D] transition-colors">
-              <Building2 className="w-5 h-5 text-amber-400" />
-            </div>
-            <div className="leading-tight">
-              <span className="block font-display font-bold text-base sm:text-lg tracking-tight text-zinc-900">
-                AARAN <span className="text-[#12372A]">ELITE</span>
-              </span>
-              <span className="block text-[11px] font-medium text-zinc-500">
-                Men&apos;s Hostel • Anna Nagar West
-              </span>
-            </div>
-          </Link>
+         <Link to="/" className="flex items-center" aria-label="Aaran Elite Men's Hostel Home">
+  <img
+    src="/images/logo.svg"
+    alt="Aaran Elite Men's Hostel"
+    className="h-12 sm:h-14 w-auto object-contain"
+  />
+</Link>
 
           <nav className="hidden md:flex items-center gap-7 text-sm font-medium" aria-label="Primary">
             {NAV_LINKS.map((link) => (
